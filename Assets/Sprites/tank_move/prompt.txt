@@ -1,0 +1,15 @@
+Created using the built-in ImageGen tool with transparent_background=true.
+Input/reference: tank_boss_side.png, the side-view tank from this conversation.
+Postprocessing: crop grid cells, align whole frames to a common ground baseline, package transparent PNG frames/sheet, GIF preview and APNG preview. No manual repainting of artwork.
+
+Use case: precise-object-edit.
+Asset type: animation sprite sheet for a Unity 2D tank boss.
+Input image: the attached left-facing side-view tank is the edit target and mandatory identity reference.
+
+Create a production sprite sheet with EXACTLY SIX successive animation frames of this SAME tank driving toward the LEFT, arranged as a clean regular grid of THREE columns and TWO rows. Chronological order is left-to-right across the first row, then left-to-right across the second row. Prefer a 1536 x 1024 pixel canvas: six equal 512 x 512 cells. No drawn grid or labels. Each complete tank stays safely inside its cell, approximately 450 px wide, with equal margins and a common track-ground baseline. The six tanks have EXACTLY the same scale, camera, orientation, proportions, silhouette, paint pattern, armor panels, hatch and cannon. Keep the cannon horizontally left-facing.
+
+Animate the visible caterpillar mechanism: top tread links advance left and bottom tread links advance right relative to the hull, smoothly wrapping around the ends; wheel hub details rotate counterclockwise. Six clearly different, EVENLY SPACED phases in one seamless repeating tread cycle. Phase 6 leads naturally back to phase 1. Keep the track outer silhouette and wheel centers fixed. The only other motion is a very subtle 1-logical-pixel suspension bob of the armored upper body and cannon: neutral, up, neutral, down, neutral, neutral. NO horizontal movement between frames: this is an in-place game locomotion loop. No recoil, explosions, smoke, dust or firing effects.
+
+Preserve the reference design: heavy olive/khaki armor, oversized turret, thick cannon, chunky dark outline, charcoal metal tracks, muted rusty wear. Consistent compact retro pixel art with crisp hard-edged pixel clusters, readable wheels and treads, same lighting in EVERY frame. Do not redraw armor details differently between frames. Do not add accessories. Do not turn the tank or change the camera. Avoid blurry or painterly shading.
+
+Actual fully transparent PNG alpha around EACH of the six sprites and throughout all spacing. Do not paint a checkerboard, colored background, ground shadow or glow. No text, numbers, UI, borders or unrelated objects. Exactly six tanks in the specified 3x2 regular grid, no partial tanks, no clipped muzzle, no overlap between cells.

@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Bullet
+  - Enemy
+  - Energy
+  - Explosion
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Ground
+    uniqueID: 753923667
+    locked: 0
+  - name: Grass
+    uniqueID: 434765823
+    locked: 0
+  - name: Decor Items
+    uniqueID: 659820609
+    locked: 0
+  - name: Tree
+    uniqueID: 1327003703
+    locked: 0
+  - name: 'Iron fench '
+    uniqueID: 1107729585
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 4081540379
+    locked: 0
+  - name: Bullet
+    uniqueID: 2653454239
+    locked: 0
+  - name: Enemy
+    uniqueID: 1856054967
+    locked: 0
+  - name: Blood
+    uniqueID: 2841709733
+    locked: 0
+  - name: Gun
+    uniqueID: 3459409969
+    locked: 0
+  - name: HealthBar
+    uniqueID: 2996023539
+    locked: 0
+  - name: GameUI
+    uniqueID: 1379268265
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
